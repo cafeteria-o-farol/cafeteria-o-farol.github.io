@@ -120,6 +120,7 @@ QR code das mesas: imprima o endereço embaixo do QR e confira de vez em quando 
 - `cardapio/index.html`: redirecionamento para o cardápio
 - `404.html`: página de erro
 - `sitemap.xml`: lista de páginas para o Google
+- `robots.txt`: libera o site para buscadores e aponta o `sitemap.xml`
 - `assets/css/style.css`: estilos e paleta da marca
 - `assets/js/main.js`: interações (status ao vivo, contagem da Hora do Farol, filtros da vitrine, menu marcado conforme a seção)
 - `assets/js/cardapio.js`: redirecionamento do endereço curto `/cardapio/`, com a mesma checagem de links do `main.js`
