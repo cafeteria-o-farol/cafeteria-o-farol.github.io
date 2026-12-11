@@ -83,7 +83,7 @@ A página `cardapio/` fica fora da busca (`noindex`), para o Google mostrar a p�
 O que só quem cuida das contas da cafeteria pode fazer:
 
 - **Perfil da Empresa no Google** (business.google.com): é o que faz a cafeteria aparecer no Maps e em buscas como "cafeteria perto de mim". Use o mesmo nome, endereço e horário do site, e coloque este site como link.
-- **Google Search Console** (search.google.com/search-console): adicione `https://cafeteria-o-farol.github.io/` como "Prefixo do URL" e verifique pela opção "Tag HTML". Essa tag vai no `<head>` do `index.html`. Depois envie o `sitemap.xml`.
+- **Google Search Console** (search.google.com/search-console): o site já está cadastrado como "Prefixo do URL" na conta Google da cafeteria, confirmado pela tag `google-site-verification` no `<head>` do `index.html` (não remova), com o `sitemap.xml` enviado. Lá dá para ver por quais buscas as pessoas chegam e pedir para o Google ler uma página nova ("Inspeção de URL" → "Solicitar indexação").
 - **Domínio próprio** (opcional, registro.br): um endereço como cafeteriaofarol.com.br pode apontar para este mesmo site pelo GitHub Pages. Se fizer isso, verifique o domínio nas configurações da conta do GitHub (Settings → Pages), para ninguém conseguir usá-lo em outro site.
 
 ## Segurança
@@ -111,7 +111,7 @@ QR code das mesas: imprima o endereço embaixo do QR e confira de vez em quando 
 - Os itens da vitrine são exemplos tirados do manual; ajustar com o cardápio real.
 - Adicionar o Instagram quando existir.
 - As mensagens da conversa na seção de pedidos são exemplos de perguntas; troque se quiser outras.
-- Enviar o sitemap no Search Console (veja "Google"). O Perfil da Empresa já existe, na conta Google da cafeteria.
+- Acompanhar no Search Console se a página inicial entrou no Google (leva alguns dias).
 - Colocar fotos no Perfil da Empresa no Google (fachada, balcão, cafés e doces) e um QR code do link de avaliação no balcão.
 
 ## Estrutura
